@@ -1,0 +1,428 @@
+
+{
+  "defaultLocale": "uk",
+  "locales": {
+    "uk": {
+      "nav": {
+        "services": "Послуги",
+        "pricing": "Ціни",
+        "team": "Майстри",
+        "gallery": "Роботи",
+        "contact": "Контакти",
+        "book": "Записатись"
+      },
+      "hero": {
+        "badge": "Традиції & Стиль",
+        "title": "БІЛЬШЕ НІЖ СТРИЖКА.\nЦЕ РИТУАЛ.",
+        "subtitle": "Класичний чоловічий простір у центрі Львова. Бездоганний сервіс, небезпечна бритва та атмосфера справжнього клубу.",
+        "ctaPrimary": "Обрати час",
+        "ctaSecondary": "Наші послуги",
+        "stats": [
+          { "value": "4.9", "label": "Рейтинг Google" },
+          { "value": "5+", "label": "Років досвіду" },
+          { "value": "10k", "label": "Задоволених клієнтів" }
+        ]
+      },
+      "brands": {
+        "title": "Працюємо з найкращими",
+        "items": ["Reuzel", "Uppercut Deluxe", "Proraso", "American Crew", "Suavecito"]
+      },
+      "about": {
+        "badge": "Історія Орест",
+        "title": "Повернення до витоків чоловічого стилю",
+        "subtitle": "Ми створили 'Орест' не просто як перукарню, а як місце сили для чоловіків. Місце, де поважають традиції класичного барберингу, але розуміють сучасні тренди.",
+        "features": [
+          "Тільки преміальна косметика",
+          "Майстри з досвідом від 3 років",
+          "Напої на вибір (кава, віскі, пиво)"
+        ]
+      },
+      "services": {
+        "badge": "Що ми робимо",
+        "title": "Наш арсенал",
+        "subtitle": "Від класичної стрижки до королівського гоління. Кожна послуга — це бездоганна увага до деталей.",
+        "items": [
+          {
+            "id": "haircut",
+            "title": "Чоловіча стрижка",
+            "description": "Миття голови, стрижка ножицями та машинкою, укладка преміальною косметикою.",
+            "price": "від 500 ₴",
+            "duration": "60 хв",
+            "image": "https://picsum.photos/seed/barber-haircut-1/800/600"
+          },
+          {
+            "id": "beard",
+            "title": "Стрижка бороди",
+            "description": "Надання форми, розпарювання, контурування небезпечною бритвою, догляд оліями.",
+            "price": "від 350 ₴",
+            "duration": "45 хв",
+            "image": "https://picsum.photos/seed/barber-beard-2/800/600"
+          },
+          {
+            "id": "shave",
+            "title": "Королівське гоління",
+            "description": "Традиційне гоління небезпечною бритвою з гарячими рушниками та масажем обличчя.",
+            "price": "від 450 ₴",
+            "duration": "45 хв",
+            "image": "https://picsum.photos/seed/barber-shave-3/800/600"
+          },
+          {
+            "id": "combo",
+            "title": "Стрижка + Борода",
+            "description": "Комплексний догляд за волоссям та бородою. Ідеальний вибір для повного оновлення.",
+            "price": "від 800 ₴",
+            "duration": "105 хв",
+            "image": "https://picsum.photos/seed/barber-combo-4/800/600"
+          }
+        ]
+      },
+      "pricing": {
+        "badge": "Прайс-лист",
+        "title": "Прозорі ціни",
+        "subtitle": "Вартість залежить від категорії майстра (Барбер / Топ-Барбер).",
+        "categories": [
+          {
+            "name": "Стрижки",
+            "items": [
+              { "name": "Чоловіча стрижка", "price": "500 / 650 ₴" },
+              { "name": "Стрижка машинкою (1-2 насадки)", "price": "300 / 400 ₴" },
+              { "name": "Дитяча стрижка (до 12 років)", "price": "400 / 500 ₴" },
+              { "name": "Стрижка подовжена", "price": "600 / 750 ₴" }
+            ]
+          },
+          {
+            "name": "Борода та Гоління",
+            "items": [
+              { "name": "Стрижка бороди", "price": "350 / 450 ₴" },
+              { "name": "Королівське гоління", "price": "450 / 550 ₴" },
+              { "name": "Камуфлювання бороди", "price": "300 / 400 ₴" },
+              { "name": "Камуфлювання сивини", "price": "400 / 500 ₴" }
+            ]
+          },
+          {
+            "name": "Комплекси",
+            "items": [
+              { "name": "Стрижка + Борода", "price": "800 / 1000 ₴" },
+              { "name": "Батько + Син", "price": "850 / 1100 ₴" },
+              { "name": "Стрижка + Гоління", "price": "900 / 1150 ₴" }
+            ]
+          }
+        ]
+      },
+      "whyUs": {
+        "badge": "Переваги",
+        "title": "Чому обирають нас",
+        "items": [
+          { "title": "Майстерність", "description": "Наші барбери постійно проходять підвищення кваліфікації та знають всі техніки." },
+          { "title": "Атмосфера", "description": "Правильна музика, зручні крісла та чоловічі розмови або тиша — за вашим бажанням." },
+          { "title": "Чистота", "description": "Стерилізація інструментів після кожного клієнта за медичними стандартами." },
+          { "title": "Пунктуальність", "description": "Цінуємо ваш час. Приймаємо чітко за записом без очікувань у чергах." }
+        ]
+      },
+      "process": {
+        "badge": "Як ми працюємо",
+        "title": "Етапи ідеальної стрижки",
+        "items": [
+          { "title": "Консультація", "description": "Обговорюємо побажання, враховуємо форму голови та тип волосся." },
+          { "title": "Підготовка", "description": "Миття голови преміальним шампунем та легкий масаж." },
+          { "title": "Стрижка", "description": "Робота ножицями та машинкою з ювелірною точністю." },
+          { "title": "Укладка", "description": "Нанесення стайлінгу та рекомендації щодо домашнього догляду." }
+        ]
+      },
+      "team": {
+        "badge": "Команда",
+        "title": "Наші майстри",
+        "subtitle": "Люди, які живуть своєю справою.",
+        "items": [
+          { "name": "Максим", "role": "Арт-директор", "image": "https://picsum.photos/seed/barber-max/400/500" },
+          { "name": "Андрій", "role": "Топ-Барбер", "image": "https://picsum.photos/seed/barber-andriy/400/500" },
+          { "name": "Олег", "role": "Барбер", "image": "https://picsum.photos/seed/barber-oleg/400/500" },
+          { "name": "Денис", "role": "Барбер", "image": "https://picsum.photos/seed/barber-denys/400/500" }
+        ]
+      },
+      "gallery": {
+        "badge": "Портфоліо",
+        "title": "Наші роботи",
+        "items": [
+          { "url": "https://picsum.photos/seed/barber-gal-1/600/800", "alt": "Стрижка кроп" },
+          { "url": "https://picsum.photos/seed/barber-gal-2/800/600", "alt": "Оформлення бороди" },
+          { "url": "https://picsum.photos/seed/barber-gal-3/600/600", "alt": "Класична стрижка" },
+          { "url": "https://picsum.photos/seed/barber-gal-4/800/800", "alt": "Фейд" },
+          { "url": "https://picsum.photos/seed/barber-gal-5/600/800", "alt": "Укладка" },
+          { "url": "https://picsum.photos/seed/barber-gal-6/800/600", "alt": "Гоління" }
+        ]
+      },
+      "video": {
+        "badge": "Атмосфера",
+        "title": "Відчуйте вайб Орест",
+        "posterUrl": "https://picsum.photos/seed/barber-video-poster/1920/1080"
+      },
+      "testimonials": {
+        "badge": "Відгуки",
+        "title": "Що кажуть клієнти",
+        "items": [
+          { "name": "Олександр В.", "text": "Найкращий фейд у Львові. Майстер Максим розуміє з півслова. Атмосфера топ, завжди пригостять кавою.", "rating": 5 },
+          { "name": "Ігор С.", "text": "Ходжу сюди вже рік. Завжди стабільна якість. Дуже зручно записуватись онлайн.", "rating": 5 },
+          { "name": "Віталій М.", "text": "Робив королівське гоління перед весіллям. Це просто релакс. Рекомендую всім спробувати.", "rating": 5 },
+          { "name": "Тарас К.", "text": "Стрижу сина тільки тут. Майстри вміють знайти підхід до дітей. Малий завжди задоволений.", "rating": 5 }
+        ]
+      },
+      "beforeAfter": {
+        "badge": "Трансформації",
+        "title": "До та Після",
+        "items": [
+          { "before": "https://picsum.photos/seed/barber-before-1/800/800", "after": "https://picsum.photos/seed/barber-after-1/800/800", "label": "Стрижка + Борода" },
+          { "before": "https://picsum.photos/seed/barber-before-2/800/800", "after": "https://picsum.photos/seed/barber-after-2/800/800", "label": "Зміна стилю" }
+        ]
+      },
+      "faq": {
+        "badge": "FAQ",
+        "title": "Часті запитання",
+        "items": [
+          { "question": "Чи потрібно записуватись заздалегідь?", "answer": "Так, ми рекомендуємо записуватись за 2-3 дні, щоб обрати зручний для вас час та улюбленого майстра." },
+          { "question": "Що робити, якщо я запізнююсь?", "answer": "Будь ласка, попередьте нас телефоном. При запізненні більше ніж на 15 хвилин ми можемо запропонувати скорочену послугу або перенести запис." },
+          { "question": "Чи стрижете ви дітей?", "answer": "Так, ми робимо дитячі стрижки для хлопчиків від 5 років. Наші майстри вміють знайти підхід до юних джентльменів." },
+          { "question": "Якою косметикою ви користуєтесь?", "answer": "Ми використовуємо тільки перевірені світові бренди преміум-сегменту: Reuzel, Uppercut Deluxe, Proraso, American Crew." },
+          { "question": "Чи можна розрахуватись карткою?", "answer": "Так, ми приймаємо оплату готівкою, банківськими картками (Apple Pay / Google Pay) та переказом." },
+          { "question": "Чим відрізняється Топ-Барбер від Барбера?", "answer": "Топ-Барбер має більший досвід роботи (від 5 років), вищу швидкість виконання та володіє складними техніками стрижки." },
+          { "question": "Чи є у вас подарункові сертифікати?", "answer": "Так, ви можете придбати подарунковий сертифікат на будь-яку суму або конкретну послугу безпосередньо в барбершопі." },
+          { "question": "Чи можна прийти з собакою?", "answer": "Так, ми pet-friendly заклад. Будемо раді бачити вас з вашим вихованцем." },
+          { "question": "Скільки часу займає стрижка?", "answer": "Стандартна чоловіча стрижка триває 60 хвилин. Стрижка бороди — 45 хвилин. Комплекс — близько 1.5 години." },
+          { "question": "Як підібрати стрижку?", "answer": "Наш майстер перед початком роботи проведе консультацію, оцінить форму вашого обличчя, структуру волосся та запропонує найкращі варіанти." }
+        ]
+      },
+      "cta": {
+        "title": "Готові оновити стиль?",
+        "subtitle": "Забронюйте свій час прямо зараз та отримайте знижку 10% на перший візит.",
+        "button": "Записатись онлайн"
+      },
+      "contact": {
+        "badge": "Контакти",
+        "title": "Чекаємо на вас",
+        "address": "вул. Староєврейська, 15, Львів",
+        "phone": "+38 (099) 123-45-67",
+        "email": "hello@orestbarber.lviv.ua",
+        "hours": "Щодня: 10:00 - 21:00",
+        "form": {
+          "name": "Ваше ім'я",
+          "phone": "Номер телефону",
+          "service": "Оберіть послугу",
+          "date": "Бажана дата",
+          "submit": "Надіслати заявку",
+          "success": "Дякуємо! Ми зателефонуємо вам для підтвердження."
+        }
+      }
+    },
+    "en": {
+      "nav": {
+        "services": "Services",
+        "pricing": "Pricing",
+        "team": "Barbers",
+        "gallery": "Gallery",
+        "contact": "Contact",
+        "book": "Book Now"
+      },
+      "hero": {
+        "badge": "Tradition & Style",
+        "title": "MORE THAN A HAIRCUT.\nIT'S A RITUAL.",
+        "subtitle": "Classic men's space in the heart of Lviv. Impeccable service, straight razor, and the atmosphere of a real club.",
+        "ctaPrimary": "Choose Time",
+        "ctaSecondary": "Our Services",
+        "stats": [
+          { "value": "4.9", "label": "Google Rating" },
+          { "value": "5+", "label": "Years Experience" },
+          { "value": "10k", "label": "Happy Clients" }
+        ]
+      },
+      "brands": {
+        "title": "We work with the best",
+        "items": ["Reuzel", "Uppercut Deluxe", "Proraso", "American Crew", "Suavecito"]
+      },
+      "about": {
+        "badge": "Orest History",
+        "title": "Return to the roots of men's style",
+        "subtitle": "We created 'Orest' not just as a barbershop, but as a place of power for men. A place where the traditions of classic barbering are respected, but modern trends are understood.",
+        "features": [
+          "Only premium cosmetics",
+          "Barbers with 3+ years experience",
+          "Drinks of choice (coffee, whiskey, beer)"
+        ]
+      },
+      "services": {
+        "badge": "What we do",
+        "title": "Our Arsenal",
+        "subtitle": "From classic haircut to royal shave. Every service is impeccable attention to detail.",
+        "items": [
+          {
+            "id": "haircut",
+            "title": "Men's Haircut",
+            "description": "Hair wash, scissors and clipper cut, styling with premium cosmetics.",
+            "price": "from 500 ₴",
+            "duration": "60 min",
+            "image": "https://picsum.photos/seed/barber-haircut-1/800/600"
+          },
+          {
+            "id": "beard",
+            "title": "Beard Trim",
+            "description": "Shaping, steaming, straight razor contouring, oil care.",
+            "price": "from 350 ₴",
+            "duration": "45 min",
+            "image": "https://picsum.photos/seed/barber-beard-2/800/600"
+          },
+          {
+            "id": "shave",
+            "title": "Royal Shave",
+            "description": "Traditional straight razor shave with hot towels and face massage.",
+            "price": "from 450 ₴",
+            "duration": "45 min",
+            "image": "https://picsum.photos/seed/barber-shave-3/800/600"
+          },
+          {
+            "id": "combo",
+            "title": "Haircut + Beard",
+            "description": "Comprehensive hair and beard care. Perfect choice for a complete refresh.",
+            "price": "from 800 ₴",
+            "duration": "105 min",
+            "image": "https://picsum.photos/seed/barber-combo-4/800/600"
+          }
+        ]
+      },
+      "pricing": {
+        "badge": "Price List",
+        "title": "Transparent Prices",
+        "subtitle": "Cost depends on the barber's category (Barber / Top-Barber).",
+        "categories": [
+          {
+            "name": "Haircuts",
+            "items": [
+              { "name": "Men's Haircut", "price": "500 / 650 ₴" },
+              { "name": "Clipper Cut", "price": "300 / 400 ₴" },
+              { "name": "Kids Haircut (under 12)", "price": "400 / 500 ₴" },
+              { "name": "Long Haircut", "price": "600 / 750 ₴" }
+            ]
+          },
+          {
+            "name": "Beard & Shave",
+            "items": [
+              { "name": "Beard Trim", "price": "350 / 450 ₴" },
+              { "name": "Royal Shave", "price": "450 / 550 ₴" },
+              { "name": "Beard Camouflage", "price": "300 / 400 ₴" },
+              { "name": "Grey Hair Camouflage", "price": "400 / 500 ₴" }
+            ]
+          },
+          {
+            "name": "Combos",
+            "items": [
+              { "name": "Haircut + Beard", "price": "800 / 1000 ₴" },
+              { "name": "Father + Son", "price": "850 / 1100 ₴" },
+              { "name": "Haircut + Shave", "price": "900 / 1150 ₴" }
+            ]
+          }
+        ]
+      },
+      "whyUs": {
+        "badge": "Advantages",
+        "title": "Why Choose Us",
+        "items": [
+          { "title": "Mastery", "description": "Our barbers constantly improve their skills and know all techniques." },
+          { "title": "Atmosphere", "description": "Right music, comfortable chairs and men's talks or silence — as you wish." },
+          { "title": "Cleanliness", "description": "Sterilization of tools after each client according to medical standards." },
+          { "title": "Punctuality", "description": "We value your time. We accept strictly by appointment without waiting in lines." }
+        ]
+      },
+      "process": {
+        "badge": "How We Work",
+        "title": "Steps of a Perfect Cut",
+        "items": [
+          { "title": "Consultation", "description": "We discuss your wishes, consider head shape and hair type." },
+          { "title": "Preparation", "description": "Hair wash with premium shampoo and light massage." },
+          { "title": "Haircut", "description": "Work with scissors and clippers with jewelry precision." },
+          { "title": "Styling", "description": "Applying styling products and recommendations for home care." }
+        ]
+      },
+      "team": {
+        "badge": "Team",
+        "title": "Our Barbers",
+        "subtitle": "People who live their craft.",
+        "items": [
+          { "name": "Maksym", "role": "Art Director", "image": "https://picsum.photos/seed/barber-max/400/500" },
+          { "name": "Andriy", "role": "Top Barber", "image": "https://picsum.photos/seed/barber-andriy/400/500" },
+          { "name": "Oleh", "role": "Barber", "image": "https://picsum.photos/seed/barber-oleg/400/500" },
+          { "name": "Denys", "role": "Barber", "image": "https://picsum.photos/seed/barber-denys/400/500" }
+        ]
+      },
+      "gallery": {
+        "badge": "Portfolio",
+        "title": "Our Work",
+        "items": [
+          { "url": "https://picsum.photos/seed/barber-gal-1/600/800", "alt": "Crop haircut" },
+          { "url": "https://picsum.photos/seed/barber-gal-2/800/600", "alt": "Beard shaping" },
+          { "url": "https://picsum.photos/seed/barber-gal-3/600/600", "alt": "Classic haircut" },
+          { "url": "https://picsum.photos/seed/barber-gal-4/800/800", "alt": "Fade" },
+          { "url": "https://picsum.photos/seed/barber-gal-5/600/800", "alt": "Styling" },
+          { "url": "https://picsum.photos/seed/barber-gal-6/800/600", "alt": "Shave" }
+        ]
+      },
+      "video": {
+        "badge": "Atmosphere",
+        "title": "Feel the Orest Vibe",
+        "posterUrl": "https://picsum.photos/seed/barber-video-poster/1920/1080"
+      },
+      "testimonials": {
+        "badge": "Reviews",
+        "title": "What Clients Say",
+        "items": [
+          { "name": "Oleksandr V.", "text": "Best fade in Lviv. Master Maksym understands perfectly. Top atmosphere, always offer coffee.", "rating": 5 },
+          { "name": "Ihor S.", "text": "Been going here for a year. Always stable quality. Very convenient to book online.", "rating": 5 },
+          { "name": "Vitaliy M.", "text": "Had a royal shave before my wedding. It's pure relax. Recommend everyone to try.", "rating": 5 },
+          { "name": "Taras K.", "text": "Only cut my son's hair here. Barbers know how to approach kids. The little one is always happy.", "rating": 5 }
+        ]
+      },
+      "beforeAfter": {
+        "badge": "Transformations",
+        "title": "Before & After",
+        "items": [
+          { "before": "https://picsum.photos/seed/barber-before-1/800/800", "after": "https://picsum.photos/seed/barber-after-1/800/800", "label": "Haircut + Beard" },
+          { "before": "https://picsum.photos/seed/barber-before-2/800/800", "after": "https://picsum.photos/seed/barber-after-2/800/800", "label": "Style Change" }
+        ]
+      },
+      "faq": {
+        "badge": "FAQ",
+        "title": "Frequently Asked Questions",
+        "items": [
+          { "question": "Do I need to book in advance?", "answer": "Yes, we recommend booking 2-3 days in advance to choose a convenient time and your favorite barber." },
+          { "question": "What if I am late?", "answer": "Please let us know by phone. If you are more than 15 minutes late, we may offer a shortened service or reschedule." },
+          { "question": "Do you cut kids' hair?", "answer": "Yes, we do kids haircuts for boys from 5 years old. Our barbers know how to approach young gentlemen." },
+          { "question": "What cosmetics do you use?", "answer": "We use only proven global premium brands: Reuzel, Uppercut Deluxe, Proraso, American Crew." },
+          { "question": "Can I pay by card?", "answer": "Yes, we accept cash, bank cards (Apple Pay / Google Pay) and transfers." },
+          { "question": "What is the difference between Top Barber and Barber?", "answer": "A Top Barber has more experience (5+ years), higher speed of execution and masters complex haircut techniques." },
+          { "question": "Do you have gift certificates?", "answer": "Yes, you can buy a gift certificate for any amount or specific service directly in the barbershop." },
+          { "question": "Can I come with a dog?", "answer": "Yes, we are a pet-friendly establishment. We will be glad to see you with your pet." },
+          { "question": "How long does a haircut take?", "answer": "A standard men's haircut takes 60 minutes. Beard trim - 45 minutes. Combo - about 1.5 hours." },
+          { "question": "How to choose a haircut?", "answer": "Our barber will consult you before starting work, evaluate your face shape, hair structure and suggest the best options." }
+        ]
+      },
+      "cta": {
+        "title": "Ready to upgrade your style?",
+        "subtitle": "Book your time right now and get a 10% discount on your first visit.",
+        "button": "Book Online"
+      },
+      "contact": {
+        "badge": "Contact",
+        "title": "Waiting for you",
+        "address": "Staroievreiska St, 15, Lviv",
+        "phone": "+38 (099) 123-45-67",
+        "email": "hello@orestbarber.lviv.ua",
+        "hours": "Daily: 10:00 - 21:00",
+        "form": {
+          "name": "Your Name",
+          "phone": "Phone Number",
+          "service": "Choose Service",
+          "date": "Preferred Date",
+          "submit": "Send Request",
+          "success": "Thank you! We will call you to confirm."
+        }
+      }
+    }
+  }
+}
