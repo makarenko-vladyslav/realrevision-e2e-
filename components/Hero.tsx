@@ -1,4 +1,3 @@
-
 "use client";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useLocale } from "@/lib/i18n";
@@ -19,7 +18,7 @@ export default function Hero() {
   const stats = t("hero.stats") as Array<{value: string, label: string}>;
 
   return (
-    <section ref={ref} className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
+    <section ref={ref} className="relative h-[70vh] min-h-[500px] flex items-center justify-center overflow-hidden">
       {/* Parallax Background */}
       <motion.div style={{ y }} className="absolute inset-0 z-0">
         <img 
@@ -31,7 +30,7 @@ export default function Hero() {
       </motion.div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 w-full pt-20">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 w-full pt-10">
         <div className="max-w-3xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -78,7 +77,7 @@ export default function Hero() {
       {/* Floating Stats */}
       <motion.div 
         style={{ opacity }}
-        className="absolute bottom-10 left-0 w-full z-20 hidden md:block"
+        className="absolute bottom-6 left-0 w-full z-20 hidden md:block"
       >
         <div className="max-w-7xl mx-auto px-6 flex justify-end gap-12">
           {stats.map((stat, i) => (

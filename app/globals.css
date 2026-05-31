@@ -6,8 +6,8 @@
   --color-bg-surface: hsl(220 15% 12%);
   --color-bg-surface-light: hsl(220 15% 16%);
   
-  --color-accent: hsl(30 85% 55%);
-  --color-accent-hover: hsl(30 85% 45%);
+  --color-accent: hsl(24 100% 50%);
+  --color-accent-hover: hsl(24 100% 40%);
   
   --color-text-main: hsl(0 0% 98%);
   --color-text-muted: hsl(220 10% 65%);
@@ -39,8 +39,8 @@
 }
 
 @keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 20px hsl(30 85% 55% / 0.2); }
-  50% { box-shadow: 0 0 40px hsl(30 85% 55% / 0.5); }
+  0%, 100% { box-shadow: 0 0 20px hsl(24 100% 50% / 0.2); }
+  50% { box-shadow: 0 0 40px hsl(24 100% 50% / 0.5); }
 }
 
 .animate-float {
